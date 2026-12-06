@@ -1,10 +1,10 @@
 {
-  "versionName": "7.2.0",
-  "versionCode": 72,
-  "status": "public",
-  "rolloutPercent": 100,
-  "allowedInstallationIds": [],
-  "apkUrl": "https://raw.githubusercontent.com/samolovesamo16-hue/attendance-leave-updat/main/app-release.apk",
-  "sha256": "dab2247c8452ef3888440f59c43893e288616dd4c405a393e5496663eb15cc91",
-  "releaseNotes": "إضافة نافذة ما الجديد بعد التحديث؛ عرض ملاحظات الإصدار؛ تحسينات وإصلاحات الإصدار 7.2.0."
+"versionName": "7.2.0",
+"versionCode": 72,
+"status": "public",
+"rolloutPercent": 100,
+"allowedInstallationIds": [],
+"apkUrl": "https://github.com/samolovesamo16-hue/attendance-leave-updat/releases/download/v7.2.0/app-release.apk",
+"sha256": "dab2247c8452ef3888440f59c43893e288616dd4c405a393e5496663eb15cc91",
+"releaseNotes": "الإصدار 7.2.0 - تحديثات وتحسينات التطبيق."
 }
